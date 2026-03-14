@@ -17,11 +17,6 @@ log_file = 'bank_data_log.txt'
 import os
 exchange_rates_csv = os.path.join(os.path.dirname(__file__), 'exchange_rate.csv')
 
-
-# Code for ETL operations on Country-GDP data
-
-# Importing the required libraries
-
 def log_progress(message):
     timestamp_format = '%Y-%m-%d-%H:%M:%S' # Year-Monthname-Day-Hour-Minute-Second
     now = dt.datetime.now() 
