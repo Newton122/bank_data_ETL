@@ -1,0 +1,6 @@
+2026-03-12-20:22:30 : ETL Job Started
+2026-03-12-20:22:32 : Data Extraction Complete.Initializing Transformation Process
+2026-03-12-20:22:32 : Data Transformation Complete.Initializing Load Process
+2026-03-12-20:22:32 : Loading data to database
+2026-03-12-20:22:32 : Data Load Complete. Running Queries
+2026-03-12-20:22:32 : ETL Job Completed
